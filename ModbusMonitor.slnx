@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ModbusHmi/ModbusHmi.csproj" />
+  <Project Path="PlcSimulator/PlcSimulator.csproj" />
+</Solution>
